@@ -1,0 +1,4 @@
+{
+  "origins": ["https://jacquesthibodeau.com", "https://www.jacquesthibodeau.com"],
+  "originsRegex": ["http://localhost:[0-9]+"]
+}
